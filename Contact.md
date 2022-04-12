@@ -1,1 +1,1 @@
-If you have encounter any issues, please feel free to submit an issue ticket on GitHub (https://github.com/CPSECapstone/Potoo/issues) 
+If you have encounter any issues, please feel free to submit an issue ticket on GitHub [here](https://github.com/CPSECapstone/Potoo/issues). 
