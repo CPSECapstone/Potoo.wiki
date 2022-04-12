@@ -1,4 +1,4 @@
-# User Guide
+# 1.0 Introduction
 
 This guide goes over how to use the admin console to view and search through recordings.  
 
@@ -7,7 +7,7 @@ This guide goes over how to use the admin console to view and search through rec
 
 This page contains a list of all recordings, the date and time the recording is from, and the name of the agent. 
 
-### Viewing recordings and transcripts
+### 2.0 Viewing recordings and transcripts
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/46657835/163048537-d75e3e03-f660-4554-a464-594bebacdae8.png">
 
@@ -16,7 +16,7 @@ This page contains a list of all recordings, the date and time the recording is 
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/46657835/163048790-503a90c7-f169-4261-90a7-3a450bd8b1e4.png">
 
-### Searching and filtering recordings
+### 3.0 Searching and filtering recordings
 
 From the home screen, navigate to the search bar in the middle towards the top.  
 This search bar can be used to filter agents by name.
